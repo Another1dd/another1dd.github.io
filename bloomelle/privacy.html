@@ -171,33 +171,40 @@
   <header>
     <a class="back" href="/bloomelle/">&#8592; Bloomelle</a>
     <h1>Privacy Policy</h1>
-    <p>Bloomelle &middot; Effective date: 2026-11-12</p>
+    <p>Bloomelle &middot; Effective date: 2026-12-03</p>
   </header>
 
   <main>
     <div class="card">
       <p>This privacy policy applies to the Bloomelle app for mobile devices, together with any related services operated by Tsimafei Lemeshchanka (collectively, the "Application"). Tsimafei Lemeshchanka is hereby referred to as the "Service Provider".</p>
-      <p>In short: Bloomelle has no account and no server of its own. Your cycle details and check-in history are stored on your device only, and period records you choose to import from Apple Health are read on your device only. The Application does send usage analytics to Google (Firebase), and these include the energy, focus, and mood ratings from each check-in, but never your period dates or cycle details. It also sends crash reports to Google (Firebase) and subscription data to Adapty, as described below.</p>
+      <p>In short: Bloomelle has no account and no server of its own. Your cycle details, check-ins, and any symptoms you log are stored on your device only and are never uploaded. Period records you choose to import from Apple Health are read on your device only. A report for your doctor is created on your phone and goes only where you send it. The Application does send usage analytics to Google (Firebase), but these never include your period dates, your energy, focus, or mood ratings, or which symptoms you log. It also sends crash reports to Google (Firebase) and subscription data to Adapty, as described below.</p>
 
       <hr>
 
       <h2>Your Cycle Details and Check-ins Stay on Your Device</h2>
       <p>To work out your cycle phase and daily recommendations, the Application stores the following on your device only:</p>
       <ul>
-        <li>The cycle details you enter, such as the start date of your last period, your cycle length, and your goal</li>
+        <li>The cycle details you enter, such as your cycle type (fairly regular, or irregular cycles or PCOS), the start dates of your periods, your cycle length, and your goal</li>
         <li>Your daily check-ins (energy, focus, and mood, each rated low, medium, or high, and whether the day's recommendation felt like a good fit) and their dates</li>
+        <li>Any symptoms you tick in a check-in (for example cramps, bloating, or poor sleep), or that you chose &ldquo;No symptoms today&rdquo;</li>
         <li>Your reminder settings (whether daily reminders are on, and at what time)</li>
       </ul>
-      <p>Apart from the check-in ratings included in analytics events (see Third Party Access below), this data is not sent to the Service Provider or to any third party, and none of it is included in crash reports.</p>
+      <p>This data is not sent to the Service Provider or to any third party, and none of it is included in analytics events or crash reports. The Application only reads it on your device to show your forecast, your energy and symptom patterns, and your report.</p>
       <p>The Application does not require an account and does not ask for your name, email address, or contact details. If you email the Service Provider, your email address and message are used only to reply to you.</p>
       <p>Reminders are scheduled as local notifications on your device. They are not sent from a server, and no push-notification token is collected.</p>
       <p>Because this data lives in the Application's storage on your device, it may be included in your device's own backups (for example iCloud Backup or Android backup) if you have them turned on. Those backups are handled by Apple or Google under their own terms and your account settings, not by the Service Provider.</p>
-      <p>You can erase your cycle details, check-ins, and reminder settings at any time with <strong>Settings &rarr; Delete All Data</strong>, which also cancels scheduled reminders. Uninstalling the Application removes its data from your device (copies may remain in device backups you made earlier). On iPhone, the Application also stores a small, non-personal &ldquo;early user&rdquo; marker in the iOS Keychain; it contains no personal or cycle data, is not removed by Delete All Data, and can remain on the device after the Application is uninstalled.</p>
+      <p>You can erase your cycle details, period history, check-ins and symptoms, and reminder settings at any time with <strong>Settings &rarr; Delete All Data</strong>, which also cancels scheduled reminders. Uninstalling the Application removes its data from your device (copies may remain in device backups you made earlier). On iPhone, the Application also stores a small, non-personal &ldquo;early user&rdquo; marker in the iOS Keychain; it contains no personal or cycle data, is not removed by Delete All Data, and can remain on the device after the Application is uninstalled.</p>
+
+      <hr>
+
+      <h2>Symptoms and the Report for Your Doctor</h2>
+      <p>Logging symptoms is optional. The symptoms you tick stay on your device with your check-ins. They are never uploaded, and analytics events never say which symptoms you logged.</p>
+      <p>If you tap <strong>Report for your doctor</strong> (in Settings or on the Energy tab), the Application creates a PDF on your phone from the last 3, 6, or 12 months of your own logs: period start dates and cycle lengths, symptom counts by month, an energy and mood summary, and your cycle type. Nothing is uploaded to make it. The PDF then opens your device's share sheet, and it goes only where you choose to send it, for example to your doctor, to Files, or to print. Once you send it somewhere, that copy is handled by the app or person you shared it with. The report is a summary of what you logged, not a diagnosis.</p>
 
       <hr>
 
       <h2>Apple Health (iPhone)</h2>
-      <p>If you tap <strong>Import from Apple Health</strong> (during setup or in Settings), the Application asks for permission to read your menstrual flow records from Apple Health. It reads them only when you tap that button and uses them on your device to work out the start date of your last period and your average cycle length. Only these two results are kept, as your cycle details, and you can still change them. The Application does not write anything to Apple Health, does not keep a copy of the records, and never sends Health data to the Service Provider or to any third party or uses it for advertising or analytics. You can turn this access off at any time in the iOS Settings app (Health &rarr; Data Access &amp; Devices &rarr; Bloomelle).</p>
+      <p>If you tap <strong>Import from Apple Health</strong> (during setup or in Settings), the Application asks for permission to read your menstrual flow records from Apple Health. It reads them only when you tap that button and uses them on your device to find your period start dates and work out your average cycle length. Only these results are kept, as your cycle details and period history, and you can still change them. The Application does not write anything to Apple Health, does not keep a copy of the flow records themselves, and never sends Health data to the Service Provider or to any third party or uses it for advertising or analytics. You can turn this access off at any time in the iOS Settings app (Health &rarr; Data Access &amp; Devices &rarr; Bloomelle).</p>
 
       <hr>
 
@@ -224,7 +231,7 @@
       <h2>Third Party Access</h2>
       <p>The Application uses the following third-party services, each with its own privacy policy:</p>
       <ul>
-        <li><strong>Google Analytics for Firebase</strong> &mdash; usage events, such as which screens are opened, whether onboarding was completed, paywall views and subscription events, and settings changes. When you save a check-in, the event includes the energy, focus, and mood levels you chose (low, medium, or high) and whether you rated the day's recommendation a good fit. Firebase also records some events automatically (such as app opens and sessions) and processes an app-instance identifier, device and operating-system information, app version, and approximate location derived from your IP address. When you import from Apple Health, the event records only whether the import worked and whether it started from setup or Settings. Events never include your period dates, cycle length, goal, the dates of your check-ins, or any Apple Health data.</li>
+        <li><strong>Google Analytics for Firebase</strong> &mdash; usage events, such as which screens are opened, whether onboarding was completed, paywall views and subscription events, and settings changes. When you save a check-in, the event records only where you opened the check-in from, not your energy, focus, or mood levels or your rating of the day's recommendation. When you log symptoms, the event records how many you ticked and whether you chose &ldquo;No symptoms today&rdquo;, never which symptoms. Other events record when you change your cycle type (fairly regular, or irregular cycles or PCOS) and where you changed it (setup, Settings, or an Apple Health suggestion), when symptom patterns are shown and whether you have Bloomelle+, when you tap to unlock symptom patterns, and when you create a report for your doctor and which range you picked (3, 6, or 12 months). Firebase also records some events automatically (such as app opens and sessions) and processes an app-instance identifier, device and operating-system information, app version, and approximate location derived from your IP address. When you import from Apple Health, the event records only whether the import worked and whether it started from setup or Settings. Events never include your period dates, cycle length, goal, the dates or ratings of your check-ins, the names of your symptoms, the contents of your report, or any Apple Health data.</li>
         <li><strong>Firebase Crashlytics</strong> &mdash; crash and error reports (stack traces, device model, operating-system version, app version) from release versions of the Application, linked to a random installation identifier generated by the Application, used to find and fix bugs.</li>
         <li><strong>Firebase Remote Config</strong> &mdash; fetches configuration values for the Application (for example whether to show the rating prompt); this involves your device contacting Google's servers with an app-instance identifier.</li>
       </ul>
@@ -255,7 +262,7 @@
       <hr>
 
       <h2>Children</h2>
-      <p>The Application is not directed at children and the Service Provider does not knowingly collect personal data from children under 16. Cycle dates and check-ins you enter are stored locally on your device only. Contact <a href="mailto:tsimafei.lemeshchanka@gmail.com">tsimafei.lemeshchanka@gmail.com</a> if aware of any issue related to children's data.</p>
+      <p>The Application is not directed at children and the Service Provider does not knowingly collect personal data from children under 16. Cycle dates, check-ins, and symptoms you enter are stored locally on your device only. Contact <a href="mailto:tsimafei.lemeshchanka@gmail.com">tsimafei.lemeshchanka@gmail.com</a> if aware of any issue related to children's data.</p>
 
       <hr>
 
